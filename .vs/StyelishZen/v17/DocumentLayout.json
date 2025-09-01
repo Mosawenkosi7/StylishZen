@@ -3,6 +3,30 @@
   "WorkspaceRootPath": "C:\\Desktop\\StyelishZen\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{4ED6EA42-BD0C-4A90-83C9-F150BF0FB4CA}|StyelishZen\\StyelishZen.csproj|c:\\desktop\\styelishzen\\styelishzen\\pages\\products\\electronics\\allelectronics.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4ED6EA42-BD0C-4A90-83C9-F150BF0FB4CA}|StyelishZen\\StyelishZen.csproj|solutionrelative:styelishzen\\pages\\products\\electronics\\allelectronics.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ED6EA42-BD0C-4A90-83C9-F150BF0FB4CA}|StyelishZen\\StyelishZen.csproj|c:\\desktop\\styelishzen\\styelishzen\\pages\\products\\electronics\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4ED6EA42-BD0C-4A90-83C9-F150BF0FB4CA}|StyelishZen\\StyelishZen.csproj|solutionrelative:styelishzen\\pages\\products\\electronics\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ED6EA42-BD0C-4A90-83C9-F150BF0FB4CA}|StyelishZen\\StyelishZen.csproj|c:\\desktop\\styelishzen\\styelishzen\\pages\\products\\shoes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4ED6EA42-BD0C-4A90-83C9-F150BF0FB4CA}|StyelishZen\\StyelishZen.csproj|solutionrelative:styelishzen\\pages\\products\\shoes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ED6EA42-BD0C-4A90-83C9-F150BF0FB4CA}|StyelishZen\\StyelishZen.csproj|c:\\desktop\\styelishzen\\styelishzen\\pages\\products\\accessories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4ED6EA42-BD0C-4A90-83C9-F150BF0FB4CA}|StyelishZen\\StyelishZen.csproj|solutionrelative:styelishzen\\pages\\products\\accessories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ED6EA42-BD0C-4A90-83C9-F150BF0FB4CA}|StyelishZen\\StyelishZen.csproj|c:\\desktop\\styelishzen\\styelishzen\\pages\\products\\accessories\\allaccessories.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4ED6EA42-BD0C-4A90-83C9-F150BF0FB4CA}|StyelishZen\\StyelishZen.csproj|solutionrelative:styelishzen\\pages\\products\\accessories\\allaccessories.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ED6EA42-BD0C-4A90-83C9-F150BF0FB4CA}|StyelishZen\\StyelishZen.csproj|c:\\desktop\\styelishzen\\styelishzen\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4ED6EA42-BD0C-4A90-83C9-F150BF0FB4CA}|StyelishZen\\StyelishZen.csproj|solutionrelative:styelishzen\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{4ED6EA42-BD0C-4A90-83C9-F150BF0FB4CA}|StyelishZen\\StyelishZen.csproj|c:\\desktop\\styelishzen\\styelishzen\\pages\\products\\clothes\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4ED6EA42-BD0C-4A90-83C9-F150BF0FB4CA}|StyelishZen\\StyelishZen.csproj|solutionrelative:styelishzen\\pages\\products\\clothes\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -13,10 +37,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{4ED6EA42-BD0C-4A90-83C9-F150BF0FB4CA}|StyelishZen\\StyelishZen.csproj|c:\\desktop\\styelishzen\\styelishzen\\styelishzen.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{4ED6EA42-BD0C-4A90-83C9-F150BF0FB4CA}|StyelishZen\\StyelishZen.csproj|solutionrelative:styelishzen\\styelishzen.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4ED6EA42-BD0C-4A90-83C9-F150BF0FB4CA}|StyelishZen\\StyelishZen.csproj|c:\\desktop\\styelishzen\\styelishzen\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{4ED6EA42-BD0C-4A90-83C9-F150BF0FB4CA}|StyelishZen\\StyelishZen.csproj|solutionrelative:styelishzen\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{4ED6EA42-BD0C-4A90-83C9-F150BF0FB4CA}|StyelishZen\\StyelishZen.csproj|c:\\desktop\\styelishzen\\styelishzen\\pages\\client\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -54,11 +74,76 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AllElectronics.cshtml",
+              "DocumentMoniker": "C:\\Desktop\\StyelishZen\\StyelishZen\\Pages\\Products\\Electronics\\AllElectronics.cshtml",
+              "RelativeDocumentMoniker": "StyelishZen\\Pages\\Products\\Electronics\\AllElectronics.cshtml",
+              "ToolTip": "C:\\Desktop\\StyelishZen\\StyelishZen\\Pages\\Products\\Electronics\\AllElectronics.cshtml",
+              "RelativeToolTip": "StyelishZen\\Pages\\Products\\Electronics\\AllElectronics.cshtml",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAFUAAACOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-01T20:50:00.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Desktop\\StyelishZen\\StyelishZen\\Pages\\Products\\Electronics\\Index.cshtml",
+              "RelativeDocumentMoniker": "StyelishZen\\Pages\\Products\\Electronics\\Index.cshtml",
+              "ToolTip": "C:\\Desktop\\StyelishZen\\StyelishZen\\Pages\\Products\\Electronics\\Index.cshtml",
+              "RelativeToolTip": "StyelishZen\\Pages\\Products\\Electronics\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-01T20:49:37.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Desktop\\StyelishZen\\StyelishZen\\Pages\\Products\\Shoes\\Index.cshtml",
+              "RelativeDocumentMoniker": "StyelishZen\\Pages\\Products\\Shoes\\Index.cshtml",
+              "ToolTip": "C:\\Desktop\\StyelishZen\\StyelishZen\\Pages\\Products\\Shoes\\Index.cshtml",
+              "RelativeToolTip": "StyelishZen\\Pages\\Products\\Shoes\\Index.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-01T20:49:24.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Desktop\\StyelishZen\\StyelishZen\\Pages\\Products\\Accessories\\Index.cshtml",
+              "RelativeDocumentMoniker": "StyelishZen\\Pages\\Products\\Accessories\\Index.cshtml",
+              "ToolTip": "C:\\Desktop\\StyelishZen\\StyelishZen\\Pages\\Products\\Accessories\\Index.cshtml",
+              "RelativeToolTip": "StyelishZen\\Pages\\Products\\Accessories\\Index.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAC4AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-01T20:48:53.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AllAccessories.cshtml",
+              "DocumentMoniker": "C:\\Desktop\\StyelishZen\\StyelishZen\\Pages\\Products\\Accessories\\AllAccessories.cshtml",
+              "RelativeDocumentMoniker": "StyelishZen\\Pages\\Products\\Accessories\\AllAccessories.cshtml",
+              "ToolTip": "C:\\Desktop\\StyelishZen\\StyelishZen\\Pages\\Products\\Accessories\\AllAccessories.cshtml",
+              "RelativeToolTip": "StyelishZen\\Pages\\Products\\Accessories\\AllAccessories.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAFcAAACSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-01T20:46:53.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "StyelishZen.csproj",
               "DocumentMoniker": "C:\\Desktop\\StyelishZen\\StyelishZen\\StyelishZen.csproj",
               "RelativeDocumentMoniker": "StyelishZen\\StyelishZen.csproj",
@@ -66,25 +151,24 @@
               "RelativeToolTip": "StyelishZen\\StyelishZen.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-08-20T10:20:14.826Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-20T10:20:14.826Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Desktop\\StyelishZen\\StyelishZen\\appsettings.json",
               "RelativeDocumentMoniker": "StyelishZen\\appsettings.json",
               "ToolTip": "C:\\Desktop\\StyelishZen\\StyelishZen\\appsettings.json",
               "RelativeToolTip": "StyelishZen\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAACwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2025-08-20T10:06:45.073Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 7,
               "Title": "Cart.cshtml.cs",
               "DocumentMoniker": "C:\\Desktop\\StyelishZen\\StyelishZen\\Pages\\Products\\Cart.cshtml.cs",
               "RelativeDocumentMoniker": "StyelishZen\\Pages\\Products\\Cart.cshtml.cs",
@@ -97,20 +181,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 6,
               "Title": "Index.cshtml.cs",
               "DocumentMoniker": "C:\\Desktop\\StyelishZen\\StyelishZen\\Pages\\Products\\Clothes\\Index.cshtml.cs",
               "RelativeDocumentMoniker": "StyelishZen\\Pages\\Products\\Clothes\\Index.cshtml.cs",
               "ToolTip": "C:\\Desktop\\StyelishZen\\StyelishZen\\Pages\\Products\\Clothes\\Index.cshtml.cs",
               "RelativeToolTip": "StyelishZen\\Pages\\Products\\Clothes\\Index.cshtml.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBsAAAAPAAAAAAAAAA==",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAkwBsAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-07-29T17:28:45.182Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 9,
               "Title": "Details.cshtml.cs",
               "DocumentMoniker": "C:\\Desktop\\StyelishZen\\StyelishZen\\Pages\\Client\\Details.cshtml.cs",
               "RelativeDocumentMoniker": "StyelishZen\\Pages\\Client\\Details.cshtml.cs",
@@ -118,11 +202,12 @@
               "RelativeToolTip": "StyelishZen\\Pages\\Client\\Details.cshtml.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA7AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-29T17:20:41.064Z"
+              "WhenOpened": "2025-07-29T17:20:41.064Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 10,
               "Title": "Details.cshtml",
               "DocumentMoniker": "C:\\Desktop\\StyelishZen\\StyelishZen\\Pages\\Client\\Details.cshtml",
               "RelativeDocumentMoniker": "StyelishZen\\Pages\\Client\\Details.cshtml",
@@ -130,11 +215,12 @@
               "RelativeToolTip": "StyelishZen\\Pages\\Client\\Details.cshtml",
               "ViewState": "AgIAACAAAAAAAAAAAAAkwC8AAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-07-29T17:18:15.364Z"
+              "WhenOpened": "2025-07-29T17:18:15.364Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 11,
               "Title": "Index.cshtml.cs",
               "DocumentMoniker": "C:\\Desktop\\StyelishZen\\StyelishZen\\Pages\\Client\\Index.cshtml.cs",
               "RelativeDocumentMoniker": "StyelishZen\\Pages\\Client\\Index.cshtml.cs",
@@ -142,11 +228,12 @@
               "RelativeToolTip": "StyelishZen\\Pages\\Client\\Index.cshtml.cs",
               "ViewState": "AgIAAAsAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-29T17:17:24.035Z"
+              "WhenOpened": "2025-07-29T17:17:24.035Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 13,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "C:\\Desktop\\StyelishZen\\StyelishZen\\Pages\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "StyelishZen\\Pages\\Shared\\_Layout.cshtml",
@@ -154,11 +241,12 @@
               "RelativeToolTip": "StyelishZen\\Pages\\Shared\\_Layout.cshtml",
               "ViewState": "AgIAAHIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-07-29T17:04:40.599Z"
+              "WhenOpened": "2025-07-29T17:04:40.599Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 14,
               "Title": "ForgetPassword.cshtml.cs",
               "DocumentMoniker": "C:\\Desktop\\StyelishZen\\StyelishZen\\Pages\\Auth\\ForgetPassword.cshtml.cs",
               "RelativeDocumentMoniker": "StyelishZen\\Pages\\Auth\\ForgetPassword.cshtml.cs",
@@ -166,11 +254,12 @@
               "RelativeToolTip": "StyelishZen\\Pages\\Auth\\ForgetPassword.cshtml.cs",
               "ViewState": "AgIAACUAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-29T16:52:34.801Z"
+              "WhenOpened": "2025-07-29T16:52:34.801Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 12,
               "Title": "Register.cshtml.cs",
               "DocumentMoniker": "C:\\Desktop\\StyelishZen\\StyelishZen\\Pages\\Auth\\Register.cshtml.cs",
               "RelativeDocumentMoniker": "StyelishZen\\Pages\\Auth\\Register.cshtml.cs",
@@ -178,11 +267,12 @@
               "RelativeToolTip": "StyelishZen\\Pages\\Auth\\Register.cshtml.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAG8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-29T16:52:15.625Z"
+              "WhenOpened": "2025-07-29T16:52:15.625Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 15,
               "Title": "LogIn.cshtml.cs",
               "DocumentMoniker": "C:\\Desktop\\StyelishZen\\StyelishZen\\Pages\\Auth\\LogIn.cshtml.cs",
               "RelativeDocumentMoniker": "StyelishZen\\Pages\\Auth\\LogIn.cshtml.cs",
@@ -190,7 +280,8 @@
               "RelativeToolTip": "StyelishZen\\Pages\\Auth\\LogIn.cshtml.cs",
               "ViewState": "AgIAABUAAAAAAAAAAAAYwCcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-29T16:51:00.526Z"
+              "WhenOpened": "2025-07-29T16:51:00.526Z",
+              "EditorCaption": ""
             }
           ]
         }
