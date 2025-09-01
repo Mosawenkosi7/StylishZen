@@ -1,0 +1,60 @@
+@page
+@model Shopping.Pages.Products.Accessories.IndexModel
+@{
+}
+
+
+<link rel="stylesheet" href="/css/Item.css">
+
+<div class="row g-3">
+    <div class="col-8 imgbox">
+        @if (!string.IsNullOrWhiteSpace(@Model.item.Img1))
+        {
+            <div class="img" style="height:300px; overflow: hidden;"> <img src="/media/Catalog/@Model.item.Img1" class="img-fluid mb-2 fit-img" /> </div>
+        }
+
+        @if (!string.IsNullOrWhiteSpace(Model.item.Img2))
+        {
+            <div class="img" style="height:300px; overflow: hidden;"> <img src="/media/Catalog/@Model.item.Img2" class="img-fluid mb-2 fit-img" /> </div>
+        }
+
+        @if (!string.IsNullOrWhiteSpace(Model.item.Img3))
+        {
+            <div class="img" style="height:300px; overflow: hidden;"> <img src="/media/Catalog/@Model.item.Img3" class="img-fluid mb-2 fit-img" /> </div>
+        }
+
+        @if (!string.IsNullOrWhiteSpace(Model.item.Img4))
+        {
+            <div class="img" style="height:300px; overflow: hidden;"> <img src="/media/Catalog/@Model.item.Img4" class="img-fluid mb-2 fit-img" /> </div>
+        }
+
+    </div>
+
+
+    <div class="col-4 itemDetails">
+        <h3> @Model.item.Name</h3>
+        <h5> R@(Model.item.Price)</h5>
+        <p> @Model.item.Description</p>
+        
+        <div class="mb-3">
+            <div class="product-info">
+                <div class="info-item mb-2">
+                    <strong>Brand:</strong> @Model.item.Brand
+                </div>
+                <div class="info-item mb-2">
+                    <strong>Category:</strong> @Model.item.Category
+                </div>
+                <div class="info-item mb-2">
+                    <strong>Availability:</strong> <span class="text-success">In Stock</span>
+                </div>
+                <div class="info-item mb-2">
+                    <strong>Shipping:</strong> <span class="text-info">Free delivery on orders over R500</span>
+                </div>
+            </div>
+        </div>
+        
+        <div>
+            <button type="button" class="btn btn-primary mt-2" onclick="addToCart(this,@Model.item.ProductId)"> Add to Cart</button>
+        </div>
+    </div>
+</div>

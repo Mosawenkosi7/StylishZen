@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+This file is used by the publish/package process of your Web project. You can customize the behavior of this process
+by editing this MSBuild file. In order to learn more about this please visit https://go.microsoft.com/fwlink/?LinkID=208121. 
+-->
+<Project>
+  <PropertyGroup>
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+    <History>True|2025-07-29T21:42:33.6082211Z||;True|2025-07-29T19:24:19.0023191+02:00||;True|2025-07-29T18:53:32.9563713+02:00||;True|2025-07-29T18:46:01.4342588+02:00||;True|2025-07-29T18:04:42.8858705+02:00||;True|2025-07-29T15:09:59.9036876+02:00||;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+  <ItemGroup>
+    <AzureDBConnectionStrings Include="Data Source=stylishzen-server.database.windows.net,1433;Initial Catalog=stylishzen-database;User ID=stylishzen-server-admin;Password=IxCtBcytEqwCp$7w" />
+    <AzureDBConnectionStrings Include="REDACTED" />
+  </ItemGroup>
+</Project>

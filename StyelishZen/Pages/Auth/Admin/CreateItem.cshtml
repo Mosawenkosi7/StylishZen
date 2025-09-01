@@ -1,0 +1,94 @@
+﻿@page
+@model StyelishZen.Pages.Auth.Admin.CreateItemModel
+@{
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8 col-lg-6">
+            <div class="card p-4 shadow-lg rounded-4">
+                @if (Model.errorMessage.Length > 0)
+                {
+                    <div class="alert alert-warning alert-dismissible fade show" role="alert">
+                        <strong>@Model.errorMessage</strong> 
+                        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                    </div>
+                }
+                else if (Model.successMessage.Length>0)
+                {
+                    <div class="alert alert-success alert-dismissible fade show" role="alert">
+                        <strong>@Model.successMessage</strong>
+                        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                    </div>
+                }
+                <h3 class="text-center mb-4">Add New Product</h3>
+                <form method="post" enctype="multipart/form-data">
+                    
+                    <div class="mb-4">
+                        <label class="form-label">Brand</label>
+                        <input type="text" class="form-control" asp-for="@Model.Brand">
+                        <span asp-validation-for="@Model.Brand" class="text-danger"></span>
+                    </div>
+
+                    
+                    <div class="mb-4">
+                        <label class="form-label">Item Name</label>
+                        <input type="text" class="form-control" asp-for="@Model.ItemName">
+                        <span asp-validation-for="@Model.ItemName" class="text-danger"></span>
+                    </div>
+
+                   
+                    <div class="mb-4">
+                        <label class="form-label">Product Category</label>
+                        <select asp-items="@Model.productCategoryList" class="form-select" asp-for="@Model.ProductId">
+                            <option value="" disabled selected>Select category</option>
+                        </select>
+                        <span asp-validation-for="@Model.ProductId" class="text-danger"></span>
+                    </div>
+
+                   
+                    <div class="mb-4">
+                        <label class="form-label">Price</label>
+                        <input type="number" class="form-control" min="0" asp-for="@Model.Price">
+                        <span asp-validation-for="@Model.Price" class="text-danger"></span>
+                    </div>
+
+                    
+                    <div class="mb-4">
+                        <label class="form-label">Description</label>
+                        <textarea class="form-control" rows="4" asp-for=@Model.Description></textarea>
+                    </div>
+
+                   
+                    <div class="mb-4">
+                        <label class="form-label">Image 1</label>
+                        <input asp-for="@Model.Image1" class="form-control">
+                        <span asp-validation-for="@Model.Image1" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-4">
+                        <label class="form-label">Image 2</label>
+                        <input class="form-control" asp-for="@Model.Image2">
+                    </div>
+
+                    <div class="mb-4">
+                        <label class="form-label">Image 3</label>
+                        <input class="form-control" asp-for="@Model.Image3">
+                    </div>
+
+                    <div class="mb-4">
+                        <label class="form-label">Image 4</label>
+                        <input class="form-control" asp-for="@Model.Image4">
+                    </div>
+
+
+                    <!-- Submit Button -->
+                    <div class="d-flex justify-content-center">
+                        <button type="submit" class="btn btn-primary mb=2">Submit</button>
+                        <a class="btn btn-danger ms-3" href="/Auth/Admin/ManageProduct">Cancel</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

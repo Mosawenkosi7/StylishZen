@@ -1,0 +1,112 @@
+﻿@page
+@model Shopping.Pages.Products.Shoes.AllShoesModel
+@{
+}
+<link rel="stylesheet" href="/css/Shoes/AllShoes.css">
+
+<div class="part1">
+	<video autoplay loop muted>
+		<source src="/media/AllShoes/allshoes.mp4" type="video/mp4" />
+	</video>
+</div>
+
+
+<div class="row">
+	<div class="col-md-3 p-0">
+		<div class="row sticky-top" ; style="background-color:#A4CCD9; top:20px; margin:-0px">
+			<h5 class="pt-2">Advanced Search</h5>
+			<form method="get">
+				@* Search item *@
+				<div class="mb-3 ">
+					<label class="form-label">Search Item</label>
+                    <input type="text" class="form-control" placeholder="Search for shoes..." asp-for="Search">
+                </div>
+
+				<!-- subcategory-->
+				<div class="mb-3">
+					<label class="form-label">Subcategory</label>
+					<select class="form-select" asp-for="Subcateory">
+						<option value="all">All</option>
+						<option value="Sneakers">Sneakers</option>
+						<option value="Laceup">Formal Shoes</option>
+						<option value="Boots">Boots</option>
+						<option value="Slides">Sandals</option>
+                    </select>
+				</div>
+				<!-- Brand Select -->
+				<div class="mb-3">
+					<label class="form-label">Brand</label>
+					<select class="form-select" asp-for="Brand">
+						<option value="all">All</option>
+						<option value="Markham">Markhams</option>
+						<option value="Nike">Nike</option>
+						<option value="Puma">Puma</option>
+						<option value="G-star">G-star</option>
+					</select>
+				</div>
+				<!-- Price Select -->
+				<div class="mb-3">
+					<label class="form-label">Price</label>
+					<select class="form-select" asp-for="PriceRange">
+						<option value="all">All</option>
+						<option value="less600">Less than R600</option>
+						<option value="600_1100">R600 - R1100</option>
+						<option value="1100_2100">R1100 - R2100</option>
+						<option value="above2100">Above R2100</option>
+					</select>
+				</div>
+
+                <!-- Buttons -->
+				<div class="d-grid gap-2 d-md-flex mb-3">
+					<button class="btn btn-primary" type="submit">Filter</button>
+					<a class="btn btn-secondary" href="/Products/Shoes/AllShoes">Reset</a>
+				</div>
+
+				
+			</form>
+		</div>
+	</div>
+	
+	<div class="col-md-9 show-item">
+		<div class="row" style="margin:0">
+			@if (Model.ShoesList.Count == 0)
+			{
+				<div class="col-12 not-found">
+					<h3 class="text-center text-muted">Oops! We couldn’t find what you’re looking for🫠.</h3>
+				</div>
+			}
+			<!-- Adjust gx-3 for spacing -->
+			@foreach (var item in Model.ShoesList)
+			{
+				<div class="col-6 col-sm-6 col-lg-3">
+
+					<div class="show-item">
+						<a href="/Products/Shoes/Index?id=@item.ProductId">
+							<div class="allshoes">
+								<div class="imageFrame">
+									<img class="img-fluid" src="/media/Catalog/@item.Img1" />
+								</div>
+								<div>
+									<h5>@item.Brand</h5>
+									<p>R@(item.Price)</p>
+								</div>
+							</div>
+						</a>
+					</div>
+
+				</div>
+			}
+		</div>
+		<nav aria-label="Page navigation example">
+			<ul class="pagination">
+				@for (int i = 1; i <= Model.totalPages; i++)
+				{
+					var activeClass = (i == Model.page) ? "active" : "";
+					<li class="page-item @activeClass">
+						<a class="page-link" href="?page=@(i)&Search=@(Model.Search)&Subcategory=@(Model.Subcateory)&Brand=@(Model.Brand)&PriceRange=@(Model.PriceRange)">@i</a>
+					</li>
+				}
+			</ul>
+		</nav>
+	</div>
+</div>

@@ -1,0 +1,49 @@
+﻿@page
+@model StyelishZen.Pages.Auth.Admin.ManageProductModel
+@{
+}
+
+<h2>Product Inventory Management</h2>
+
+<a class="btn btn-success mt-2" href="/Auth/Admin/CreateItem">Add Product</a>
+
+<div class="row mt-4">
+    <form class="form-inline my-2 my-lg-0 d-flex gap-3">
+        <input class="form-control mr-sm-2 w-auto" type="search" placeholder="Search" aria-label="Search">
+        <button class="btn btn-outline-success my-2 my-sm-0" type="submit">Search</button>
+    </form>
+</div>
+
+
+<div class="row mt-5">
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Product Id</th>
+                <th>Name</th>
+                <th>Category</th>
+                <th>Image</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @foreach (var item in Model.productList)
+            {
+                <tr>
+                    <td>@item.ProductId</td>
+                    <td>@item.Name</td>
+                    <td>@item.Category</td>
+                    <td>
+                        <img src="/media/Catalog/@item.Img1" width="100" />
+                    </td>
+                    <td>
+                        <a class="btn btn-primary btn-sm" href="/Auth/Admin/Update?id=@item.ProductId">Edit</a>
+                        <a class="btn btn-danger btn-sm" href="">Delete</a>
+                    </td>
+
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

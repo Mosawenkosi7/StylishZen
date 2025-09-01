@@ -1,0 +1,82 @@
+﻿@page
+@model StyelishZen.Pages.Client.DetailsModel
+@{
+}
+
+<h3 class="rounded p-2 text-white text-center" style="background-color: #08618d;">Order Details</h3>
+
+<div class="border rounded" p-3 mb-3>
+    <h3>Order</h3>
+    <table class="table">
+        <tr>
+            <td>Order ID</td>
+            <td>@Model.orderInfo.id</td>
+        </tr>
+        <tr>
+            <td>Order Date</td>
+            <td>@Model.orderInfo.orderDate</td>
+        </tr>
+        <tr>
+            <td>Delivery Address</td>
+            <td>@Model.orderInfo.address</td>
+        </tr>
+        <tr>
+            <td>Payment Method</td>
+            <td>@Model.orderInfo.paymentMethod</td>
+        </tr>
+        <tr>
+            <td>Payment Status</td>
+            <td>
+                @Model.orderInfo.paymentStatus
+            </td>
+        </tr>
+        <tr>
+            <td>Order Status</td>
+            <td>
+                @Model.orderInfo.orderStatus
+
+            </td>
+        </tr>
+    </table>
+</div>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Product</th>
+            <th style="width:100px">Quantity</th>
+            <th style="width:100px">Price</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @{
+            decimal subtotal = 0;
+        }
+        @foreach (var item in Model.orderInfo.orderItems)
+        {
+            subtotal += item.product.Price * item.quantity;
+            <tr>
+                <td>
+                    <h4>@item.product.Name</h4>
+                    @item.product.Brand <br />
+                    R @(item.product.Price)
+                </td>
+                <td>
+                    @item.quantity
+                </td>
+                <td>
+
+                    @item.product.Price.ToString("C", System.Globalization.CultureInfo.CreateSpecificCulture("en-ZA"))
+
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<div class="text-end m-3">
+    <strong>Subtotal:</strong>R @subtotal <br />
+    <strong>Shipping Fee</strong>R @Model.orderInfo.shippingCost <br />
+    <strong>Total:</strong>R @(subtotal + Model.orderInfo.shippingCost)
+</div>

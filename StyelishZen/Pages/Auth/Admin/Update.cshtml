@@ -1,0 +1,142 @@
+﻿@page
+@model StyelishZen.Pages.Auth.Admin.UpdateModel
+@{
+}
+<style>
+    .pict_section {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+        gap: 16px;
+        background-color: blue;
+        width: 600px;
+        height: 550px;
+    }
+
+        .pict_section div {
+            row-gap: 16px;
+            display: flex;
+            flex-direction: column;
+        }
+
+            .pict_section div img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                display: block;
+            }
+
+    .img-frame {
+        width: 100%;
+        height: 230px;
+        background-color: red;
+    }
+</style>
+
+<h2 class="mb-2">Update Product Information</h2>
+<div class="container mt-3">
+    @if (Model.errorMessage.Length > 0)
+    {
+        <div class="alert alert-warning alert-dismissible fade show" role="alert">
+            <strong>@Model.errorMessage</strong>
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    }
+    else if (@Model.successMessage.Length > 0)
+    {
+
+        <div class="alert alert-success alert-dismissible fade show" role="alert">
+            <strong>@Model.successMessage</strong>
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    }
+    <div class="row">
+        <!-- Form within a single row -->
+        <div class="col-12">
+            <form method="post" enctype="multipart/form-data">
+                <!-- Product Id -->
+                <div class="mb-3 d-flex align-items-center">
+                    <label class="me-2" style="width: 120px;">Product Id</label>
+                    <input type="email" class="form-control-plaintext" readonly value="@Model.Id">
+                </div>
+
+                <!-- Brand -->
+                <div class="mb-3 d-flex align-items-center">
+                    <label class="me-2" style="width: 120px;">Brand</label>
+                    <input type="text" class="form-control" style="width: 300px;" asp-for="@Model.Brand">
+                </div>
+
+                <!-- Product Name -->
+                <div class="mb-3 d-flex align-items-center">
+                    <label class="me-2" style="width: 120px;">Product Name</label>
+                    <input type="text" class="form-control" style="width: 300px;" asp-for="@Model.Name">
+                </div>
+
+                <!-- Price -->
+                <div class="mb-3 d-flex align-items-center">
+                    <label class="me-2" style="width: 120px;">Price</label>
+                    <input type="number" class="form-control" style="width: 300px;" asp-for="@Model.Price">
+                    <span asp-validation-for="@Model.Price" class="text-danger"></span>
+                </div>
+
+                <!-- Description -->
+                <div class="mb-4">
+                    <label class="form-label">Description</label>
+                    <textarea class="form-control" rows="4" asp-for="@Model.Description"></textarea>
+                </div>
+
+                <!-- Product Images in 2x2 Grid (Aligned to left side with space on right) -->
+                <div class="mb-4">
+                    <label class="form-label">Product Images</label>
+                    <div class="row g-2" style="width: 50%; margin-left: 0;">
+                        <div class="col-md-6 d-flex justify-content-center">
+                            <div class="text-center" style="max-width: 220px;">
+                                <img src="/media/Catalog/@Model.Image1FileName1" class="img-fluid mb-2" style="max-height: 200px;" alt="Image 1" />
+                                <input type="hidden" asp-for="@Model.Image1FileName1" />
+                                <input type="file" asp-for="@Model.ImageFile1" class="form-control" />
+                            </div>
+                        </div>
+                        <div class="col-md-6 d-flex justify-content-center">
+                            <div class="text-center" style="max-width: 220px;">
+                                <img src="/media/Catalog/@Model.Image1FileName2" class="img-fluid mb-2" style="max-height: 200px;" alt="Image 2" />
+                                <input type="hidden" asp-for="@Model.Image1FileName2" />
+                                <input type="file" asp-for="@Model.ImageFile2" class="form-control" />
+                            </div>
+                        </div>
+                        <div class="col-md-6 d-flex justify-content-center">
+                            <div class="text-center" style="max-width: 220px;">
+                                <img src="/media/Catalog/@Model.Image1FileName3" class="img-fluid mb-2" style="max-height: 200px;" alt="Image 3" />
+                                <input type="hidden" asp-for="@Model.Image1FileName3" />
+                                <input type="file" asp-for="@Model.ImageFile3" class="form-control" />
+                            </div>
+                        </div>
+                        <div class="col-md-6 d-flex justify-content-center">
+                            <div class="text-center" style="max-width: 220px;">
+                                <img src="/media/Catalog/@Model.Image1FileName4" class="img-fluid mb-2" style="max-height: 200px;" alt="Image 4" />
+                                <input type="hidden" asp-for="@Model.Image1FileName4" />
+                                <input type="file" asp-for="@Model.ImageFile4" class="form-control" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Submit and Cancel Buttons -->
+                <div class="d-flex justify-content-start">
+                    <button type="submit" class="btn btn-primary mb-2 me-2">Submit</button>
+                    <a class="btn btn-danger mb-2" href="/Auth/Admin/ManageProduct">Cancel</a>
+                </div>
+            </form>
+
+        </div>
+    </div>
+</div>
+
+<script>
+    const imageContainer = document.querySelectorAll(".img-frame");
+
+    function HideImages() {
+        imageContainer.forEach(img => {
+            img.style.display = "none";
+        });
+    }
+</script>

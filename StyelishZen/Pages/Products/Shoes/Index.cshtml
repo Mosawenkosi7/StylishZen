@@ -1,0 +1,80 @@
+﻿@page
+@model Shopping.Pages.Products.Shoes.IndexModel
+@{
+}
+
+
+<link rel="stylesheet" href="/css/Item.css">
+
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+            const sizeButtons = document.querySelectorAll('.size-btn');
+            const selectedSizeInput = document.getElementById('selectedSize');
+
+            sizeButtons.forEach(button => {
+                button.addEventListener('click', function () {
+                    const selectedValue = this.getAttribute('data-size');
+
+                    // If this is already selected, deselect it
+                    if (this.classList.contains('selected')) {
+                        this.classList.remove('selected');
+                        selectedSizeInput.value = null;
+                    } else {
+                        // Deselect all, then select this one
+                        sizeButtons.forEach(btn => btn.classList.remove('selected'));
+                        this.classList.add('selected');
+                        selectedSizeInput.value = selectedValue;
+                    }
+                });
+            });
+        });
+</script>
+
+<div class="row g-3">
+    <div class="col-8 imgbox">
+        @if (!string.IsNullOrWhiteSpace(@Model.item.Img1))
+        {
+            <div class="img" style="height:300px; overflow: hidden;"> <img src="/media/Catalog/@Model.item.Img1" class="img-fluid mb-2 fit-img" /> </div>
+        }
+
+        @if (!string.IsNullOrWhiteSpace(Model.item.Img2))
+        {
+            <div class="img" style="height:300px; overflow: hidden;"> <img src="/media/Catalog/@Model.item.Img2" class="img-fluid mb-2 fit-img" /> </div>
+        }
+
+        @if (!string.IsNullOrWhiteSpace(Model.item.Img3))
+        {
+            <div class="img" style="height:300px; overflow: hidden;"> <img src="/media/Catalog/@Model.item.Img3" class="img-fluid mb-2 fit-img" /> </div>
+        }
+
+        @if (!string.IsNullOrWhiteSpace(Model.item.Img4))
+        {
+            <div class="img" style="height:300px; overflow: hidden;"> <img src="/media/Catalog/@Model.item.Img4" class="img-fluid mb-2 fit-img" /> </div>
+        }
+
+    </div>
+
+
+    <div class="col-4 itemDetails">
+        <h3> @Model.item.Name</h3>
+        <h5> R@(Model.item.Price)</h5>
+        <p> @Model.item.Description</p>
+        <div>
+
+            <div class="mb-3">
+                <label class="form-label"> SIZE</label> <br />
+                <span asp-validation-for="SelectedSize" class="text-danger"> </span>
+                <div class="size-container">
+                    @for (int i = 1; i < 12; i++)
+                    {
+                        <button type="button" class="size-btn @(Model.SelectedSize == i ? " selected" : "")" data-size="@i"> @i </button>
+                    }
+
+                </div>
+                <input type="hidden" asp-for="SelectedSize" id="selectedSize" />
+            </div>
+            <button type="button" class="btn btn-primary mt-2" onclick="addToCart(this,@Model.item.ProductId)"> Add to Cart</button>
+
+        </div>
+    </div>
+</div>

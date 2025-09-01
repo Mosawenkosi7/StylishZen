@@ -1,0 +1,101 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<link rel="stylesheet" href="~/css/LandingPage.css">
+
+
+<div class="landing">
+    <h2>Your Style, Your Way — Anytime, Anywhere!</h2>
+</div>
+
+
+
+<div class="product">
+    <a class="btn btn-primary allProduct" style="text-align:center" href="/Products/Shoes/AllShoes">Shop All Shoes</a>
+    <div class="allShoes">
+
+        @foreach (var item in Model.productCategory)
+        {
+            @if (item.ForeignId == 1)
+            {
+                <div class="card" style="width: 18rem;">
+                    <h5 class="card-title">@item.Name</h5>
+                    <div class="categoryImg">
+                        <img class="card-img-top" src="~/media/Category/@item.Image" alt="Card image cap">
+                    </div>
+                    <a href="#" class="btn btn-primary">Shop</a>
+                </div>
+            }
+        }
+
+    </div>
+</div>
+
+
+
+
+<div class="product">
+    <a class="btn btn-primary allProduct" style="text-align:center" href="/Products/Clothes/AllClothes">Shop All Clothes</a>
+    <div class="allShoes">
+
+        @foreach (var item in Model.productCategory)
+        {
+            @if (item.ForeignId == 2)
+            {
+                <div class="card" style="width: 18rem;">
+                    <h5 class="card-title">@item.Name</h5>
+                    <div class="categoryImg">
+                        <img class="card-img-top" src="~/media/Category/@item.Image" alt="Card image cap">
+                    </div>
+                    <a href="#" class="btn btn-primary">Shop</a>
+                </div>
+            }
+        }
+
+    </div>
+</div>
+
+<div class="product">
+    <a class="btn btn-primary allProduct" style="text-align:center" href="/Products/Accessories/AllAccessories">Shop All Accessories</a>
+    <div class="allShoes">
+
+        @foreach (var item in Model.productCategory)
+        {
+            @if (item.ForeignId == 3)
+            {
+                <div class="card" style="width: 18rem;">
+                    <h5 class="card-title">@item.Name</h5>
+                    <div class="categoryImg">
+                        <img class="card-img-top" src="~/media/Category/@item.Image" alt="Card image cap">
+                    </div>
+                    <a href="#" class="btn btn-primary">Shop</a>
+                </div>
+            }
+        }
+
+    </div>
+</div>
+
+<div class="product">
+    <a class="btn btn-primary allProduct" style="text-align:center" href="/Products/Electronics/AllElectronics">Shop All Electronics</a>
+    <div class="allShoes">
+
+        @foreach (var item in Model.productCategory)
+        {
+            @if (item.ForeignId == 4)
+            {
+                <div class="card" style="">
+                    <h5 class="card-title">@item.Name</h5>
+                    <div class="categoryImg">
+                        <img class="card-img-top" src="~/media/Category/@item.Image" alt="Card image cap">
+                    </div>
+                    <a href="#" class="btn btn-primary">Shop</a>
+                </div>
+            }
+        }
+
+    </div>
+</div>

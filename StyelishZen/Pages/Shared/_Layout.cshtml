@@ -1,0 +1,179 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StylishZen</title>
+    <script type="importmap"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="/css/home.css" asp-append-version="true" />
+
+    <script>
+                const addToCart = (button, itemId) => {
+            // Debug: Check if itemId is being passed correctly
+            console.log("addToCart called with itemId:", itemId);
+            console.log("itemId type:", typeof itemId);
+
+            // Validate itemId
+            if (!itemId || itemId === 'undefined' || itemId === undefined) {
+                console.error("Invalid itemId passed to addToCart:", itemId);
+                alert("Error: Invalid product ID");
+                return;
+            }
+
+            // Get the old cart value from cookie
+            let oldCartValue = getCookieValue("shopping_cart");
+            console.log("Current cart value:", oldCartValue);
+
+            // Append hyphen if oldCartValue exists
+            if (oldCartValue) {
+                oldCartValue += "-";
+            } else {
+                oldCartValue = "";
+            }
+
+            // Add the new item to the cart
+            let newCartValue = oldCartValue + itemId;
+            console.log("New cart value:", newCartValue);
+
+            // Set the cookie
+            document.cookie = "shopping_cart=" + newCartValue + ";path=/";
+
+            // Count items and update the badge
+            const itemsArray = newCartValue.split('-').filter(item => item !== ''); // Filter empty strings
+            let countItems = itemsArray.length;
+            console.log("Cart items:", itemsArray);
+            console.log("Cart count:", countItems);
+
+            // Update badge if it exists
+            const badgeElement = document.getElementById("countBadge");
+            if (badgeElement) {
+                badgeElement.innerHTML = countItems;
+            }
+
+            // Change button text
+            button.innerHTML = "Added <i class='bi bi-cart-check text-dark' style='font-size:20px'></i>";
+        };
+
+        // Function to get cookie value by name
+        const getCookieValue = (cookieName) => {
+            const cookieArray = document.cookie.split(';');
+            for (let i = 0; i < cookieArray.length; i++) {
+                let cookie = cookieArray[i].trim();
+                if (cookie.startsWith(cookieName + "=")) {
+                    return cookie.split('=')[1];
+                }
+            }
+            return "";
+        };
+    </script>
+
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow">
+            <div class="container">
+                <a class="navbar-brand" asp-area="" asp-page="/Index">
+                    <img src="/media/stylishZen.png" width="80" height="80" />
+                    StylishZen
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
+                    <ul class="navbar-nav flex-grow-1">
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-page="/Index">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-page="/Privacy">Privacy</a>
+                        </li>
+                    </ul>
+                    @{
+                        string cookieValue = Context.Request.Cookies["shopping_cart"] ?? "";
+                        int cartSize = 0;
+                        if (cookieValue.Length > 0)
+                        {
+                            cartSize = cookieValue.Split("-").Length;
+                        }
+                    }
+                    <ul class="navbar-nav d-flex justify-content-center mr-3">
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-page="/Products/Cart">
+                                <i class="bi bi-cart4 text-danger" style="font-size:30px"></i>
+                                <span class="badge rounded-pill text-bg-danger" id="countBadge" style="vertical-align:top">@cartSize</span>
+                            </a>
+                        </li>
+                    </ul>
+
+
+                    @* add log-in and register logic *@
+                    <ul class="navbar-nav">
+
+                        @if (Context.Session.GetString("role") == null)
+                        {
+                            <li class="nav-item">
+                                <a class="btn btn-outline-primary me-2" asp-area="" asp-page="/Auth/Register">Register</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="btn btn-outline-primary me-2" asp-area="" asp-page="/Auth/LogIn">Sign-In</a>
+                            </li>
+                        }
+
+                        else if (Context.Session.GetString("role")?.Equals("client") == true)
+                        {
+                            <li class="nav-item dropdown">
+                                <button class="btn btn-dark dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+                                    @Context.Session.GetString("name")
+                                </button>
+                                <ul class="dropdown-menu dropdown-menu-dark">
+                                    <li><a class="dropdown-item" asp-page="/Client/Index">Orders</a></li>
+                                    <li><a class="dropdown-item" asp-page="#">Profile</a></li>
+                                    <li><a class="dropdown-item" asp-page="/Auth/Logout">Log Out</a></li>
+                                </ul>
+                            </li>
+                        }
+
+                        else if (Context.Session.GetString("role")?.Equals("admin") == true)
+                        {
+                            <li class="nav-item dropdown">
+                                <button class="btn btn-dark dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+                                    Admin
+                                </button>
+                                <ul class="dropdown-menu dropdown-menu-dark">
+                                    <li><a class="dropdown-item" href="/Auth/Admin/ManageProduct">Manage Products</a></li>
+                                    <li><a class="dropdown-item" href="/Auth/Admin/Orders/Index">Orders</a></li>
+                                    <li><a class="dropdown-item" href="#">Messages</a></li>
+                                    <li><a class="dropdown-item" href="/Auth/Logout">Log Out</a></li>
+                                </ul>
+                            </li>
+                        }
+                    </ul>
+
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer class="border-top footer text-muted">
+        <div class="container">
+            &copy; 2025 - Shopping - <a asp-area="" asp-page="/Privacy">Privacy</a>
+        </div>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
