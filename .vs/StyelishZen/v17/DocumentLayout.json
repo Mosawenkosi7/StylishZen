@@ -46,8 +46,7 @@
               "RelativeToolTip": "StyelishZen\\Pages\\Products\\Cart.cshtml",
               "ViewState": "AgIAAG8AAAAAAAAAAAAAAIEAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-02T19:54:35.247Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-02T19:54:35.247Z"
             },
             {
               "$type": "Document",
@@ -69,7 +68,7 @@
               "RelativeDocumentMoniker": "StyelishZen\\wwwroot\\css\\Item.css",
               "ToolTip": "C:\\Desktop\\StyelishZen\\StyelishZen\\wwwroot\\css\\Item.css",
               "RelativeToolTip": "StyelishZen\\wwwroot\\css\\Item.css",
-              "ViewState": "AgIAAF4AAAAAAAAAAAAAAHcAAAAgAAAAAAAAAA==",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAAALQAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
               "WhenOpened": "2025-09-02T18:57:23.835Z",
               "EditorCaption": ""
@@ -110,9 +109,9 @@
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Desktop\\StyelishZen\\StyelishZen\\Pages\\Products\\Shoes\\Index.cshtml",
               "RelativeDocumentMoniker": "StyelishZen\\Pages\\Products\\Shoes\\Index.cshtml",
-              "ToolTip": "C:\\Desktop\\StyelishZen\\StyelishZen\\Pages\\Products\\Shoes\\Index.cshtml",
-              "RelativeToolTip": "StyelishZen\\Pages\\Products\\Shoes\\Index.cshtml",
-              "ViewState": "AgIAAJsAAAAAAAAAAAAAAL4AAACYAAAAAAAAAA==",
+              "ToolTip": "C:\\Desktop\\StyelishZen\\StyelishZen\\Pages\\Products\\Shoes\\Index.cshtml*",
+              "RelativeToolTip": "StyelishZen\\Pages\\Products\\Shoes\\Index.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-09-02T18:58:51.914Z",
               "EditorCaption": ""

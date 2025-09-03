@@ -57,36 +57,42 @@
         });
 </script>
 
+
+<div class="back-link-mobile">
+    <a href="/Products/Shoes/AllShoes" style="color:black" > <i class="bi bi-arrow-left"></i> Back to Shoes</a>
+</div>
 <div class="images-info-box">
     <!-- Desktop Images -->
     <div class="desktop-images">
-        @if (!string.IsNullOrWhiteSpace(@Model.item.Img1))
-        {
-            <div class="img" style="height:300px; overflow: hidden;">
-                <img src="/media/Catalog/@Model.item.Img1" class="img-fluid mb-2 fit-img" />
-            </div>
-        }
+        <div class="imgbox">
+            @if (!string.IsNullOrWhiteSpace(@Model.item.Img1))
+            {
+                <div class="img" style="height:300px; overflow: hidden;">
+                    <img src="/media/Catalog/@Model.item.Img1" class="img-fluid mb-2 fit-img" />
+                </div>
+            }
 
-        @if (!string.IsNullOrWhiteSpace(Model.item.Img2))
-        {
-            <div class="img" style="height:300px; overflow: hidden;">
-                <img src="/media/Catalog/@Model.item.Img2" class="img-fluid mb-2 fit-img" />
-            </div>
-        }
+            @if (!string.IsNullOrWhiteSpace(Model.item.Img2))
+            {
+                <div class="img" style="height:300px; overflow: hidden;">
+                    <img src="/media/Catalog/@Model.item.Img2" class="img-fluid mb-2 fit-img" />
+                </div>
+            }
 
-        @if (!string.IsNullOrWhiteSpace(Model.item.Img3))
-        {
-            <div class="img" style="height:300px; overflow: hidden;">
-                <img src="/media/Catalog/@Model.item.Img3" class="img-fluid mb-2 fit-img" />
-            </div>
-        }
+            @if (!string.IsNullOrWhiteSpace(Model.item.Img3))
+            {
+                <div class="img" style="height:300px; overflow: hidden;">
+                    <img src="/media/Catalog/@Model.item.Img3" class="img-fluid mb-2 fit-img" />
+                </div>
+            }
 
-        @if (!string.IsNullOrWhiteSpace(Model.item.Img4))
-        {
-            <div class="img" style="height:300px; overflow: hidden;">
-                <img src="/media/Catalog/@Model.item.Img4" class="img-fluid mb-2 fit-img" />
-            </div>
-        }
+            @if (!string.IsNullOrWhiteSpace(Model.item.Img4))
+            {
+                <div class="img" style="height:300px; overflow: hidden;">
+                    <img src="/media/Catalog/@Model.item.Img4" class="img-fluid mb-2 fit-img" />
+                </div>
+            }
+        </div>
     </div>
 
     @* Image Carousel for Mobile *@

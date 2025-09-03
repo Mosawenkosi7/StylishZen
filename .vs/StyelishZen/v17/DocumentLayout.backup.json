@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "C:\\Desktop\\StyelishZen\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{4ED6EA42-BD0C-4A90-83C9-F150BF0FB4CA}|StyelishZen\\StyelishZen.csproj|c:\\desktop\\styelishzen\\styelishzen\\pages\\products\\shoes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{4ED6EA42-BD0C-4A90-83C9-F150BF0FB4CA}|StyelishZen\\StyelishZen.csproj|solutionrelative:styelishzen\\pages\\products\\shoes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{4ED6EA42-BD0C-4A90-83C9-F150BF0FB4CA}|StyelishZen\\StyelishZen.csproj|c:\\desktop\\styelishzen\\styelishzen\\wwwroot\\css\\item.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
       "RelativeMoniker": "D:0:0:{4ED6EA42-BD0C-4A90-83C9-F150BF0FB4CA}|StyelishZen\\StyelishZen.csproj|solutionrelative:styelishzen\\wwwroot\\css\\item.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ED6EA42-BD0C-4A90-83C9-F150BF0FB4CA}|StyelishZen\\StyelishZen.csproj|c:\\desktop\\styelishzen\\styelishzen\\pages\\products\\shoes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4ED6EA42-BD0C-4A90-83C9-F150BF0FB4CA}|StyelishZen\\StyelishZen.csproj|solutionrelative:styelishzen\\pages\\products\\shoes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{4ED6EA42-BD0C-4A90-83C9-F150BF0FB4CA}|StyelishZen\\StyelishZen.csproj|c:\\desktop\\styelishzen\\styelishzen\\pages\\products\\cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -46,8 +46,7 @@
               "RelativeToolTip": "StyelishZen\\Pages\\Products\\Cart.cshtml",
               "ViewState": "AgIAAG8AAAAAAAAAAAAAAIEAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-02T19:54:35.247Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-02T19:54:35.247Z"
             },
             {
               "$type": "Document",
@@ -63,13 +62,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Item.css",
               "DocumentMoniker": "C:\\Desktop\\StyelishZen\\StyelishZen\\wwwroot\\css\\Item.css",
               "RelativeDocumentMoniker": "StyelishZen\\wwwroot\\css\\Item.css",
               "ToolTip": "C:\\Desktop\\StyelishZen\\StyelishZen\\wwwroot\\css\\Item.css",
               "RelativeToolTip": "StyelishZen\\wwwroot\\css\\Item.css",
-              "ViewState": "AgIAAF4AAAAAAAAAAAAAAHcAAAAgAAAAAAAAAA==",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAAALQAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
               "WhenOpened": "2025-09-02T18:57:23.835Z",
               "EditorCaption": ""
@@ -106,13 +105,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Desktop\\StyelishZen\\StyelishZen\\Pages\\Products\\Shoes\\Index.cshtml",
               "RelativeDocumentMoniker": "StyelishZen\\Pages\\Products\\Shoes\\Index.cshtml",
               "ToolTip": "C:\\Desktop\\StyelishZen\\StyelishZen\\Pages\\Products\\Shoes\\Index.cshtml",
               "RelativeToolTip": "StyelishZen\\Pages\\Products\\Shoes\\Index.cshtml",
-              "ViewState": "AgIAAJsAAAAAAAAAAAAAAL4AAACYAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAABOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-09-02T18:58:51.914Z",
               "EditorCaption": ""

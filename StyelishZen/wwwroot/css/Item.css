@@ -105,6 +105,7 @@ imgbox img {
     .mobile-slider {
         display: block;
         width: 100%;
+        margin-top: 18px;
     }
 
     /* Fix for mobile carousel imgbox */
@@ -115,7 +116,7 @@ imgbox img {
     }
 
     .mobile-slider .imgbox div {
-        height: 300px;
+        height: 200px;
         display: flex;
         justify-content: center;
         align-items: center;
@@ -174,5 +175,9 @@ imgbox img {
     /* Faster carousel transitions */
     .mobile-slider.carousel {
         --bs-carousel-transition: transform 0.4s ease-in-out;
+    }
+
+    .back-link-mobile {
+        margin-top: 10px;
     }
 }
