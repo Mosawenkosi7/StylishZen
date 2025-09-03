@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "H8EN/RcYD5o=",
+  "dgSpecHash": "6DE5gcj4NI8=",
   "success": true,
-  "projectFilePath": "C:\\Users\\mosam\\OneDrive\\Desktop\\StyelishZen\\StyelishZen\\StyelishZen.csproj",
+  "projectFilePath": "C:\\Desktop\\StyelishZen\\StyelishZen\\StyelishZen.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\mosam\\.nuget\\packages\\azure.core\\1.44.1\\azure.core.1.44.1.nupkg.sha512",
     "C:\\Users\\mosam\\.nuget\\packages\\azure.identity\\1.13.2\\azure.identity.1.13.2.nupkg.sha512",

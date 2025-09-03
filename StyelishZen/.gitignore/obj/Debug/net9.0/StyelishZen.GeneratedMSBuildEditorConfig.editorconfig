@@ -9,113 +9,121 @@ build_property.EnforceExtendedAnalyzerRules =
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = StyelishZen
 build_property.RootNamespace = StyelishZen
-build_property.ProjectDir = C:\Users\mosam\OneDrive\Desktop\StyelishZen\StyelishZen\
+build_property.ProjectDir = C:\Desktop\StyelishZen\StyelishZen\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.RazorLangVersion = 9.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = 
-build_property.MSBuildProjectDirectory = C:\Users\mosam\OneDrive\Desktop\StyelishZen\StyelishZen
+build_property.MSBuildProjectDirectory = C:\Desktop\StyelishZen\StyelishZen
 build_property._RazorSourceGeneratorDebug = 
 build_property.EffectiveAnalysisLevelStyle = 9.0
 build_property.EnableCodeStyleSeverity = 
 
-[C:/Users/mosam/OneDrive/Desktop/StyelishZen/StyelishZen/Pages/Auth/Admin/CreateItem.cshtml]
+[C:/Desktop/StyelishZen/StyelishZen/Pages/Auth/Admin/CreateItem.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQXV0aFxBZG1pblxDcmVhdGVJdGVtLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mosam/OneDrive/Desktop/StyelishZen/StyelishZen/Pages/Auth/Admin/ManageProduct.cshtml]
+[C:/Desktop/StyelishZen/StyelishZen/Pages/Auth/Admin/ManageProduct.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQXV0aFxBZG1pblxNYW5hZ2VQcm9kdWN0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mosam/OneDrive/Desktop/StyelishZen/StyelishZen/Pages/Auth/Admin/Orders/Details.cshtml]
+[C:/Desktop/StyelishZen/StyelishZen/Pages/Auth/Admin/Orders/Details.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQXV0aFxBZG1pblxPcmRlcnNcRGV0YWlscy5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mosam/OneDrive/Desktop/StyelishZen/StyelishZen/Pages/Auth/Admin/Orders/Index.cshtml]
+[C:/Desktop/StyelishZen/StyelishZen/Pages/Auth/Admin/Orders/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQXV0aFxBZG1pblxPcmRlcnNcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mosam/OneDrive/Desktop/StyelishZen/StyelishZen/Pages/Auth/Admin/Update.cshtml]
+[C:/Desktop/StyelishZen/StyelishZen/Pages/Auth/Admin/Update.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQXV0aFxBZG1pblxVcGRhdGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mosam/OneDrive/Desktop/StyelishZen/StyelishZen/Pages/Auth/ForgetPassword.cshtml]
+[C:/Desktop/StyelishZen/StyelishZen/Pages/Auth/ForgetPassword.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQXV0aFxGb3JnZXRQYXNzd29yZC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mosam/OneDrive/Desktop/StyelishZen/StyelishZen/Pages/Auth/LogIn.cshtml]
+[C:/Desktop/StyelishZen/StyelishZen/Pages/Auth/LogIn.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQXV0aFxMb2dJbi5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mosam/OneDrive/Desktop/StyelishZen/StyelishZen/Pages/Auth/Logout.cshtml]
+[C:/Desktop/StyelishZen/StyelishZen/Pages/Auth/Logout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQXV0aFxMb2dvdXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mosam/OneDrive/Desktop/StyelishZen/StyelishZen/Pages/Auth/Register.cshtml]
+[C:/Desktop/StyelishZen/StyelishZen/Pages/Auth/Register.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQXV0aFxSZWdpc3Rlci5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mosam/OneDrive/Desktop/StyelishZen/StyelishZen/Pages/Client/Details.cshtml]
+[C:/Desktop/StyelishZen/StyelishZen/Pages/Client/Details.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2xpZW50XERldGFpbHMuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mosam/OneDrive/Desktop/StyelishZen/StyelishZen/Pages/Client/Index.cshtml]
+[C:/Desktop/StyelishZen/StyelishZen/Pages/Client/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2xpZW50XEluZGV4LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mosam/OneDrive/Desktop/StyelishZen/StyelishZen/Pages/Error.cshtml]
+[C:/Desktop/StyelishZen/StyelishZen/Pages/Error.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXJyb3IuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mosam/OneDrive/Desktop/StyelishZen/StyelishZen/Pages/Index.cshtml]
+[C:/Desktop/StyelishZen/StyelishZen/Pages/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mosam/OneDrive/Desktop/StyelishZen/StyelishZen/Pages/Privacy.cshtml]
+[C:/Desktop/StyelishZen/StyelishZen/Pages/Privacy.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJpdmFjeS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mosam/OneDrive/Desktop/StyelishZen/StyelishZen/Pages/Products/Accessories/AllAccessories.cshtml]
+[C:/Desktop/StyelishZen/StyelishZen/Pages/Products/Accessories/AllAccessories.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJvZHVjdHNcQWNjZXNzb3JpZXNcQWxsQWNjZXNzb3JpZXMuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mosam/OneDrive/Desktop/StyelishZen/StyelishZen/Pages/Products/Cart.cshtml]
+[C:/Desktop/StyelishZen/StyelishZen/Pages/Products/Accessories/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJvZHVjdHNcQWNjZXNzb3JpZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Desktop/StyelishZen/StyelishZen/Pages/Products/Cart.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJvZHVjdHNcQ2FydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mosam/OneDrive/Desktop/StyelishZen/StyelishZen/Pages/Products/Clothes/AllClothes.cshtml]
+[C:/Desktop/StyelishZen/StyelishZen/Pages/Products/Clothes/AllClothes.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJvZHVjdHNcQ2xvdGhlc1xBbGxDbG90aGVzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mosam/OneDrive/Desktop/StyelishZen/StyelishZen/Pages/Products/Clothes/Index.cshtml]
+[C:/Desktop/StyelishZen/StyelishZen/Pages/Products/Clothes/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJvZHVjdHNcQ2xvdGhlc1xJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mosam/OneDrive/Desktop/StyelishZen/StyelishZen/Pages/Products/Electronics/AllElectronics.cshtml]
+[C:/Desktop/StyelishZen/StyelishZen/Pages/Products/Electronics/AllElectronics.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJvZHVjdHNcRWxlY3Ryb25pY3NcQWxsRWxlY3Ryb25pY3MuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mosam/OneDrive/Desktop/StyelishZen/StyelishZen/Pages/Products/Shoes/AllShoes.cshtml]
+[C:/Desktop/StyelishZen/StyelishZen/Pages/Products/Electronics/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJvZHVjdHNcRWxlY3Ryb25pY3NcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Desktop/StyelishZen/StyelishZen/Pages/Products/Shoes/AllShoes.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJvZHVjdHNcU2hvZXNcQWxsU2hvZXMuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mosam/OneDrive/Desktop/StyelishZen/StyelishZen/Pages/Products/Shoes/Index.cshtml]
+[C:/Desktop/StyelishZen/StyelishZen/Pages/Products/Shoes/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJvZHVjdHNcU2hvZXNcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mosam/OneDrive/Desktop/StyelishZen/StyelishZen/Pages/Shared/_ValidationScriptsPartial.cshtml]
+[C:/Desktop/StyelishZen/StyelishZen/Pages/Shared/_ValidationScriptsPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mosam/OneDrive/Desktop/StyelishZen/StyelishZen/Pages/_ViewImports.cshtml]
+[C:/Desktop/StyelishZen/StyelishZen/Pages/_ViewImports.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mosam/OneDrive/Desktop/StyelishZen/StyelishZen/Pages/_ViewStart.cshtml]
+[C:/Desktop/StyelishZen/StyelishZen/Pages/_ViewStart.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mosam/OneDrive/Desktop/StyelishZen/StyelishZen/Pages/Shared/_Layout.cshtml]
+[C:/Desktop/StyelishZen/StyelishZen/Pages/Shared/_Layout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9MYXlvdXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = b-6ce8kwbeiy

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\mosam\\OneDrive\\Desktop\\StyelishZen\\StyelishZen\\StyelishZen.csproj": {}
+    "C:\\Desktop\\StyelishZen\\StyelishZen\\StyelishZen.csproj": {}
   },
   "projects": {
-    "C:\\Users\\mosam\\OneDrive\\Desktop\\StyelishZen\\StyelishZen\\StyelishZen.csproj": {
+    "C:\\Desktop\\StyelishZen\\StyelishZen\\StyelishZen.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\mosam\\OneDrive\\Desktop\\StyelishZen\\StyelishZen\\StyelishZen.csproj",
+        "projectUniqueName": "C:\\Desktop\\StyelishZen\\StyelishZen\\StyelishZen.csproj",
         "projectName": "StyelishZen",
-        "projectPath": "C:\\Users\\mosam\\OneDrive\\Desktop\\StyelishZen\\StyelishZen\\StyelishZen.csproj",
+        "projectPath": "C:\\Desktop\\StyelishZen\\StyelishZen\\StyelishZen.csproj",
         "packagesPath": "C:\\Users\\mosam\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\mosam\\OneDrive\\Desktop\\StyelishZen\\StyelishZen\\obj\\",
+        "outputPath": "C:\\Desktop\\StyelishZen\\StyelishZen\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

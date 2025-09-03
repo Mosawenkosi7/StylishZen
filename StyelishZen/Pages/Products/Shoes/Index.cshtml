@@ -3,7 +3,6 @@
 @{
 }
 
-
 <link rel="stylesheet" href="/css/Item.css">
 
 <script>
@@ -27,54 +26,169 @@
                     }
                 });
             });
+
+            // Preload carousel images for smoother transitions
+            const carouselImages = document.querySelectorAll('.mobile-slider .carousel-item img');
+            carouselImages.forEach(img => {
+                const preloadImg = new Image();
+                preloadImg.src = img.src;
+                preloadImg.onload = function() {
+                    img.style.opacity = '1';
+                };
+                img.style.opacity = '0.7';
+                img.style.transition = 'opacity 0.3s ease';
+            });
+
+            // Add smooth transitions to carousel
+            const carousel = document.getElementById('carouselExampleIndicators');
+            if (carousel) {
+                carousel.addEventListener('slide.bs.carousel', function (e) {
+                    const nextImg = e.relatedTarget.querySelector('img');
+                    if (nextImg) {
+                        nextImg.style.opacity = '0.7';
+                        const preloadImg = new Image();
+                        preloadImg.src = nextImg.src;
+                        preloadImg.onload = function() {
+                            nextImg.style.opacity = '1';
+                        };
+                    }
+                });
+            }
         });
 </script>
 
-<div class="row g-3">
-    <div class="col-8 imgbox">
+<div class="images-info-box">
+    <!-- Desktop Images -->
+    <div class="desktop-images">
         @if (!string.IsNullOrWhiteSpace(@Model.item.Img1))
         {
-            <div class="img" style="height:300px; overflow: hidden;"> <img src="/media/Catalog/@Model.item.Img1" class="img-fluid mb-2 fit-img" /> </div>
+            <div class="img" style="height:300px; overflow: hidden;">
+                <img src="/media/Catalog/@Model.item.Img1" class="img-fluid mb-2 fit-img" />
+            </div>
         }
 
         @if (!string.IsNullOrWhiteSpace(Model.item.Img2))
         {
-            <div class="img" style="height:300px; overflow: hidden;"> <img src="/media/Catalog/@Model.item.Img2" class="img-fluid mb-2 fit-img" /> </div>
+            <div class="img" style="height:300px; overflow: hidden;">
+                <img src="/media/Catalog/@Model.item.Img2" class="img-fluid mb-2 fit-img" />
+            </div>
         }
 
         @if (!string.IsNullOrWhiteSpace(Model.item.Img3))
         {
-            <div class="img" style="height:300px; overflow: hidden;"> <img src="/media/Catalog/@Model.item.Img3" class="img-fluid mb-2 fit-img" /> </div>
+            <div class="img" style="height:300px; overflow: hidden;">
+                <img src="/media/Catalog/@Model.item.Img3" class="img-fluid mb-2 fit-img" />
+            </div>
         }
 
         @if (!string.IsNullOrWhiteSpace(Model.item.Img4))
         {
-            <div class="img" style="height:300px; overflow: hidden;"> <img src="/media/Catalog/@Model.item.Img4" class="img-fluid mb-2 fit-img" /> </div>
+            <div class="img" style="height:300px; overflow: hidden;">
+                <img src="/media/Catalog/@Model.item.Img4" class="img-fluid mb-2 fit-img" />
+            </div>
         }
-
     </div>
 
+    @* Image Carousel for Mobile *@
+    @{
+        // Create a list of available images
+        var availableImages = new List<string>();
+        if (!string.IsNullOrWhiteSpace(Model.item.Img1)) availableImages.Add(Model.item.Img1);
+        if (!string.IsNullOrWhiteSpace(Model.item.Img2)) availableImages.Add(Model.item.Img2);
+        if (!string.IsNullOrWhiteSpace(Model.item.Img3)) availableImages.Add(Model.item.Img3);
+        if (!string.IsNullOrWhiteSpace(Model.item.Img4)) availableImages.Add(Model.item.Img4);
+    }
 
-    <div class="col-4 itemDetails">
-        <h3> @Model.item.Name</h3>
-        <h5> R@(Model.item.Price)</h5>
-        <p> @Model.item.Description</p>
-        <div>
+    @if (availableImages.Count > 0)
+    {
+        <div id="carouselExampleIndicators" class="carousel slide mobile-slider" data-bs-ride="carousel">
 
-            <div class="mb-3">
-                <label class="form-label"> SIZE</label> <br />
-                <span asp-validation-for="SelectedSize" class="text-danger"> </span>
-                <div class="size-container">
-                    @for (int i = 1; i < 12; i++)
+            <!-- Indicators (only if more than 1 image) -->
+            @if (availableImages.Count > 1)
+            {
+                <div class="carousel-indicators">
+                    @for (int i = 0; i < availableImages.Count; i++)
                     {
-                        <button type="button" class="size-btn @(Model.SelectedSize == i ? " selected" : "")" data-size="@i"> @i </button>
+                        <button type="button"
+                                data-bs-target="#carouselExampleIndicators"
+                                data-bs-slide-to="@i"
+                                class="@(i == 0 ? "active" : "")"
+                                aria-current="@(i == 0 ? "true" : "false")"
+                                aria-label="Slide @(i + 1)">
+                        </button>
                     }
-
                 </div>
-                <input type="hidden" asp-for="SelectedSize" id="selectedSize" />
-            </div>
-            <button type="button" class="btn btn-primary mt-2" onclick="addToCart(this,@Model.item.ProductId)"> Add to Cart</button>
+            }
 
+            <!-- Carousel Items -->
+            <div class="carousel-inner">
+                @for (int i = 0; i < availableImages.Count; i++)
+                {
+                    <div class="carousel-item @(i == 0 ? "active" : "")">
+                        <img src="/media/Catalog/@availableImages[i]"
+                             class="d-block w-100"
+                             alt="Image @(i + 1)"
+                             loading="eager" />
+                    </div>
+                }
+            </div>
+
+            <!-- Navigation arrows (only if more than 1 image) -->
+            @if (availableImages.Count > 1)
+            {
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            }
+        </div>
+    }
+
+
+
+    <!-- Product Information -->
+    <div class="itemDetails">
+        <h3>@Model.item.Name</h3>
+        <h5>R@(Model.item.Price)</h5>
+        <p>@Model.item.Description</p>
+
+        <div class="mb-3">
+            <div class="product-info">
+                <div class="info-item mb-2">
+                    <strong>Brand:</strong> @Model.item.Brand
+                </div>
+                <div class="info-item mb-2">
+                    <strong>Category:</strong> @Model.item.Category
+                </div>
+            </div>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">SIZE</label><br />
+            <span asp-validation-for="SelectedSize" class="text-danger"></span>
+            <div class="size-container">
+                @{
+                    string[] sizes = { "6", "7", "8", "9", "10", "11", "12" };
+                }
+                @for (int i = 0; i < sizes.Length; i++)
+                {
+                    var currentSize = sizes[i];
+                    <button type="button"
+                            class="size-btn @(Model.SelectedSize?.ToString() == currentSize ? "selected" : "")"
+                            data-size="@currentSize">
+                        @currentSize
+                    </button>
+                }
+            </div>
+            <input type="hidden" asp-for="SelectedSize" id="selectedSize" />
+        </div>
+
+        <div>
+            <button type="button" class="btn btn-primary mt-2" onclick="addToCart(this,@Model.item.ProductId)" style="background-color:black;border:none">Add to Cart</button>
         </div>
     </div>
 </div>
